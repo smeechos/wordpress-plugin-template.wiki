@@ -41,13 +41,13 @@ Open up a new Finder window, and open the folder that was just cloned onto the d
 
 ![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-directory-move.png)
 
-As stated in the image above, only copy the highlighted files on the left to the plugin directory on the right. You definitely **do not** want to copy the `.git` directory or the `.gitignore` file, as they are specific to this repository, and in plugin development, it is very common to store a plugin in its own repository, and therefore would have its own `.git` directory and `.gitignore` file. In addition, they're completely irrelevant to WordPress. 
+As stated in the image above, only copy the highlighted files on the left to the plugin directory on the right. You definitely **do not** want to copy the `.git` directory or the `.gitignore` file, as they are specific to this repository, and in plugin development, it is very common to store a plugin in its own repository, and therefore would have its own `.git` directory and `.gitignore` file.
 
 The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
 
 **Step Three**
 
-Now that you've got the template in the right location, you'll need to being in the plugin's dependencies. Before we do that, you should update the `package.json` file included to cater to your plugin. The following properties should get updated:
+Now that you've got the plugin template in the right location, you'll need to bring in the plugin's dependencies for local development. Before we do that, you should update the `package.json` file included to cater to your plugin. The following properties should get updated:
 
 | Property | Value |
 | ----------------- | ----------------- |
