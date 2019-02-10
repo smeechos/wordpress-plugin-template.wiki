@@ -45,6 +45,6 @@ As stated in the image above, only copy the highlighted files on the left to the
 The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
 
 **Step Three**
-Renaming constants
 
-**Finishing Up**
+
+**Step Four**
