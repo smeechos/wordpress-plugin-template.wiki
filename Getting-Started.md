@@ -36,6 +36,7 @@ The first step is to get a copy of the files. You can put these files anywhere o
 This will place a local copy of this repo on the desktop.
 
 **Step Two**
+
 Open up a new Finder window, and open the folder that was just cloned onto the desktop. You'll want to copy the set of files that are highlighted in blue on the left, and move them to the plugins directory in your local WordPress environment. In this example, we'll be moving the necessary files into a new plugin directory called `my-plugin`:
 
 ![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-directory-move.png)
@@ -45,6 +46,7 @@ As stated in the image above, only copy the highlighted files on the left to the
 The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
 
 **Step Three**
+
 Now that you've got the template in the right location, you'll need to being in the plugin's dependencies. Before we do that, you should update the `package.json` file included to cater to your plugin. The following properties should get updated:
 
 | Property | Value |
