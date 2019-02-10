@@ -45,6 +45,30 @@ As stated in the image above, only copy the highlighted files on the left to the
 The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
 
 **Step Three**
+Now that you've got the template in the right location, you'll need to being in the plugin's dependencies. Before we do that, you should update the `package.json` file included to cater to your plugin. The following properties should get updated:
 
+| Property | Value |
+| ----------------- | ----------------- |
+| name | The name of your plugin (e.g. my-plugin). |
+| version | The version will be 1.0.0 and it should only be updated after the first version changes. [Semantic Versioning](https://semver.org/) is a popular method of versioning software and is recommended. |
+| description | A useful description of the plugin. |
+| repository | If your plugin is stored in a repository, you should update these fields, otherwise you can just remove it. |
+| author | The author of the plugin. |
+| license | The license you choose for the plugin (most WordPress plugins are released under the GPL, which is the same license that WordPress itself uses). |
+| bugs | A link to where bugs for your plugin can be found. Feel free to remove this if you're unsure. |
+| homepage | A homepage for your plugin. Feel free to remove this if you're unsure. |
+
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/package-json.png)
+
+As stated in the above image, leave the `devDependencies` section alone, unless you have a solid understanding of this file, what it does, and you're comfortable modifying it.
+
+You'll want to `cd` into the plugin's root (where the Gulp file is located - `gulpfile.js`), and run the following command:
+
+```
+npm install
+```
+
+This will bring in all the dependencies we need for our plugin development (Gulp).
 
 **Step Four**
+TBD...
