@@ -36,8 +36,15 @@ The first step is to get a copy of the files. You can put these files anywhere o
 This will place a local copy of this repo on the desktop.
 
 **Step Two**
-Open up a new Finder window, and open the folder that was just cloned onto the desktop. You'll want to copy the set of files that are highlighted in blue on the image to the left, and move them to the plugins directory in your local WordPress environment. In this example, we'll be moving the necessary files into a new plugin directory called `my-plugin`:
+Open up a new Finder window, and open the folder that was just cloned onto the desktop. You'll want to copy the set of files that are highlighted in blue on the left, and move them to the plugins directory in your local WordPress environment. In this example, we'll be moving the necessary files into a new plugin directory called `my-plugin`:
 
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-directory-move.png)
 
+As stated in the image above, only copy the highlighted files on the left to the plugin directory on the right. You definitely **do not** want to copy the `.git` directory or the `.gitignore` file, as they are specific to this repository, and in plugin development, it is very common to store a plugin in its own repository, and therefore will have its own `.git` directory and `.gitignore` file. In addition, they're completely irrelevant to WordPress. 
 
-End with an example of getting some data out of the system or using it for a little demo
+The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
+
+**Step Three**
+Renaming constants
+
+**Finishing Up**
