@@ -73,4 +73,17 @@ npm install
 This will bring in all the dependencies we need for our plugin development (Gulp).
 
 **Step Four**
-TBD...
+
+Several things need to be renamed to be unique to your plugin. For each **Item To Change**, change all instances of it within the plugin files.
+
+| Item To Change | New Value | Description |
+| --- | --- | --- |
+| `/wordpress-plugin-template.php` | `/my-plugin.php` | This is the main plugin file, and this should match the plugin directory name that you chose when moving the files (in this example, the directory was `/my-plugin`, so the file name is `my-plugin.php`. |
+| The `$plugin_name` property of the `WP_Plugin_Template_Admin_Settings` class | Your plugin's name. | The text to be displayed in the title tags of the page when the menu is selected. |
+| The `$plugin_menu` property of the `WP_Plugin_Template_Admin_Settings` class | Your plugin's name. | The text that will display in the sidebar for your plugin in the WordPress admin. |
+| `WP_Plugin_Template_Admin_Settings` | `Your_Plugin_Admin_Settings` | The `_Load_Assets` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Load_Assets. This can be found in `/my-plugin/includes/class-load-assets.php`. |
+| `WP_Plugin_Template_Load_Assets` | `Your_Plugin_Name_Load_Assets` | The `_Load_Assets` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Load_Assets. This can be found in `/my-plugin/includes/class-admin-settings.php`. |
+| `PLUGIN_ROOT_DIR` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR' | Sets the plugin root directory. This is used throughout the plugin to help include files properly. |
+| `PLUGIN_BASE_NAME` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_BASE_NAME' | Sets the plugin base name. This is used to with a hook to add a link to the plugin settings page from WordPress' main plugin overview page within the admin.
+| `PLUGIN_URL` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_URL' | Sets the plugin root directory URL. This is used to help enqueue CSS and JS properly.
+| `PLUGIN_SLUG_NAME` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR' | Sets the plugin root directory. This is used throughout the plugin to help include files properly. |
