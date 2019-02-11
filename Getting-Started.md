@@ -80,7 +80,7 @@ Several things need to be renamed to be unique to your plugin. For each **Item T
 
 This section tells WordPress some basic information regarding your plugin. This can be found in the main plugin file, `/wordpress-plugin-template.php`. Each item in the below screenshot should be changed to what you feel works for your plugin. For more information about the plugin header, please refer to the [WordPress documentation](https://developer.wordpress.org/plugins/plugin-basics/header-requirements/).
 
-https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-header.png
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-header.png)
 
 ### File: /wordpress-plugin-template.php
 
@@ -198,11 +198,10 @@ After following each of the above steps, everything should be working properly. 
 
 To test that it works correctly, you must `cd` into the directory that has the Gulp file (`gulpfile.js`). From there, run the `gulp` command, and if installed correctly, you should see the following output:
 
-https://github.com/smeechos/wordpress-plugin-template/blob/master/images/gulp-test.png
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/gulp-test.png)
 
 **Activating the Plugin**
 
 We just want to confirm we can activate the plugin, view our settings page, and save a value.
 
-https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-page.png
-
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-page.png)
