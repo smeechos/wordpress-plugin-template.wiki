@@ -218,4 +218,8 @@ We just want to confirm we can activate the plugin, view our settings page, and 
 
 ![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-page.png)
 
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-settings-page.png)
+
+![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-settings-saved.png)
+
 That's it! You should be free from here to begin customizing and build a great new plugin! For more information, please refer to the rest of the documentation.
