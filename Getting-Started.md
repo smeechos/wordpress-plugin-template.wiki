@@ -146,7 +146,7 @@ Sets the plugin root directory. This is used throughout the plugin to help inclu
 
 **New Value**
 
-I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR').
+I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_ROOT_DIR`).
 
 ### Constant: `PLUGIN_BASE_NAME`
 
@@ -158,7 +158,7 @@ Sets the plugin base name. This is used to with a hook to add a link to the plug
 
 **New Value**
 
-I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_BASE_NAME').
+I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_BASE_NAME`).
 
 ### Constant: `PLUGIN_URL`
 
@@ -170,7 +170,7 @@ Sets the plugin root directory URL. This is used to help enqueue CSS and JS prop
 
 **New Value**
 
-I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_URL').
+I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_URL`).
 
 ### Constant: `PLUGIN_SLUG_NAME`
 
@@ -182,4 +182,4 @@ This is used in many places throughout the plugin. Feel free to change anything 
 
 **New Value**
 
-I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_SLUG_NAME').
+I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_SLUG_NAME`).
