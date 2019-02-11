@@ -205,3 +205,5 @@ To test that it works correctly, you must `cd` into the directory that has the G
 We just want to confirm we can activate the plugin, view our settings page, and save a value.
 
 ![](https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-page.png)
+
+That's it! You should be free from here to begin customizing and build a great new plugin! For more information, please refer to the rest of the documentation.
