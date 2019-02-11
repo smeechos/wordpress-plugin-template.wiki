@@ -2,7 +2,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 If you're already familiar with this template and have used it in the past, then feel free to just download the files and continue with what works for you. For everyone else, reading the below may be helpful.
 
-### Prerequisites
+# Prerequisites
 
 What things you need to install the software and how to install them:
 
@@ -23,9 +23,9 @@ There are many options for local WordPress development for various reason, so an
 * [VCCW](http://vccw.cc/)
 * [XAMP](https://www.apachefriends.org/index.html)
 
-### Installing
+# Installing
 
-**Step One**
+## Step One
 
 The first step is to get a copy of the files. You can put these files anywhere on your computer, but it should be somewhere you'll easily be able to access them (for this example we'll use the desktop). Open up the terminal, and execute the following commands:
 
@@ -35,7 +35,7 @@ The first step is to get a copy of the files. You can put these files anywhere o
 ```
 This will place a local copy of this repo on the desktop.
 
-**Step Two**
+## Step Two
 
 Open up a new Finder window, and open the folder that was just cloned onto the desktop. You'll want to copy the set of files that are highlighted in blue on the left, and move them to the plugins directory in your local WordPress environment. In this example, we'll be moving the necessary files into a new plugin directory called `my-plugin`:
 
@@ -45,7 +45,7 @@ As stated in the image above, only copy the highlighted files on the left to the
 
 The `image` directory is there for images related to this repository for our documentation purposes. Your plugin can still of course use an `images` directory for its own purposes, I just wanted to make the distinction clear and why we aren't copying the directory in this example.
 
-**Step Three**
+## Step Three
 
 Now that you've got the plugin template in the right location, you'll need to bring in the plugin's dependencies for local development. Before we do that, you should update the `package.json` file included to cater to your plugin. The following properties should get updated:
 
@@ -72,18 +72,114 @@ npm install
 
 This will bring in all the dependencies we need for our plugin development (Gulp).
 
-**Step Four**
+## Step Four
 
 Several things need to be renamed to be unique to your plugin. For each **Item To Change**, change all instances of it within the plugin files.
 
-| Item To Change | New Value | Description |
-| --- | --- | --- |
-| `/wordpress-plugin-template.php` | `/my-plugin.php` | This is the main plugin file, and this should match the plugin directory name that you chose when moving the files (in this example, the directory was `/my-plugin`, so the file name is `my-plugin.php`. |
-| The `$plugin_name` property of the `WP_Plugin_Template_Admin_Settings` class | Your plugin's name. | The text to be displayed in the title tags of the page when the menu is selected. |
-| The `$plugin_menu` property of the `WP_Plugin_Template_Admin_Settings` class | Your plugin's name. | The text that will display in the sidebar for your plugin in the WordPress admin. |
-| `WP_Plugin_Template_Admin_Settings` | `Your_Plugin_Admin_Settings` | The `_Load_Assets` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Load_Assets. This can be found in `/my-plugin/includes/class-load-assets.php`. |
-| `WP_Plugin_Template_Load_Assets` | `Your_Plugin_Name_Load_Assets` | The `_Load_Assets` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Load_Assets. This can be found in `/my-plugin/includes/class-admin-settings.php`. |
-| `PLUGIN_ROOT_DIR` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR' | Sets the plugin root directory. This is used throughout the plugin to help include files properly. |
-| `PLUGIN_BASE_NAME` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_BASE_NAME' | Sets the plugin base name. This is used to with a hook to add a link to the plugin settings page from WordPress' main plugin overview page within the admin.
-| `PLUGIN_URL` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_URL' | Sets the plugin root directory URL. This is used to help enqueue CSS and JS properly.
-| `PLUGIN_SLUG_NAME` | I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR' | Sets the plugin root directory. This is used throughout the plugin to help include files properly. |
+### File: /wordpress-plugin-template.php
+
+This is the main plugin file, and this should match the plugin directory name that you chose when moving the files (in this example, the directory was `/my-plugin`, so the file name is `my-plugin.php`.
+
+**Item To Change**
+
+The file name itself, `/wordpress-plugin-template.php`.
+
+**New Value**
+
+`/my-plugin.php`
+
+### Class Attribute: $plugin_name
+
+This is the text to be displayed in the title tags of the page when the menu is selected.
+
+**Item To Change**
+
+The `$plugin_name` property of the `WP_Plugin_Template_Admin_Settings` class.
+
+**New Value**
+
+Your plugin's name (e.g. 'My Plugin').
+
+### Class Attribute: $plugin_menu
+
+The text that will display in the sidebar for your plugin in the WordPress admin.
+
+**Item To Change**
+
+The `$plugin_menu` property of the `WP_Plugin_Template_Admin_Settings` class.
+
+**New Value**
+
+Your plugin's name (e.g. 'My Plugin').
+
+### Class Name: `WP_Plugin_Template_Admin_Settings`
+
+This is the class responsible for setting up the plugin settings. The `_Admin_Settings` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Admin_Settings. This can be found in `/my-plugin/includes/class-admin-settings.php`.
+
+**Item To Change**
+
+The class `WP_Plugin_Template_Admin_Settings`.
+
+**New Value**
+
+`Your_Plugin_Name_Admin Settings`.
+
+### Class Name: `WP_Plugin_Template_Load_Assets`
+
+This is the class that is responsible for loading the necessary assets for the plugin (CSS & JS).The `_Load_Assets` part is fine, but the front should be unique to your plugin. In our example, it would be `My_Plugin_Load_Assets. This can be found in `/my-plugin/includes/class-load-assets.php`.
+
+**Item To Change**
+
+The class `WP_Plugin_Template_Load_Assets`.
+
+**New Value**
+
+`Your_Plugin_Name_Load_Assets`
+
+### Constant: `PLUGIN_ROOT_DIR`
+
+Sets the plugin root directory. This is used throughout the plugin to help include files properly.
+
+**Item to Change**
+
+`PLUGIN_ROOT_DIR`
+
+**New Value**
+
+I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_ROOT_DIR').
+
+### Constant: `PLUGIN_BASE_NAME`
+
+Sets the plugin base name. This is used to with a hook to add a link to the plugin settings page from WordPress' main plugin overview page within the admin.
+
+**Item to Change**
+
+`PLUGIN_BASE_NAME`
+
+**New Value**
+
+I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_BASE_NAME').
+
+### Constant: `PLUGIN_URL`
+
+Sets the plugin root directory URL. This is used to help enqueue CSS and JS properly.
+
+**Item to Change**
+
+`PLUGIN_URL`
+
+**New Value**
+
+I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_URL').
+
+### Constant: `PLUGIN_SLUG_NAME`
+
+This is used in many places throughout the plugin. Feel free to change anything if you feel you may need something more specific for your plugin.
+
+**Item to Change**
+
+`PLUGIN_SLUG_NAME`
+
+**New Value**
+
+I'd suggest prefixing this constant (e.g. 'MY_PLUGIN_PLUGIN_SLUG_NAME').
