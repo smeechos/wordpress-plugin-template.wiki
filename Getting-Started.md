@@ -152,7 +152,7 @@ The `wpplugintemplate_` prefix for all functions that have it.
 
 **New Value**
 
-You should use the sam value that you are using in the `Text Domain` field in the plugin header (see the first item in step four).
+You should use the sam value that you are using in the `Text Domain` field in the plugin header (see the first item in step four). In our example, it would be `mypluginname`, and an example function could look like this: `mypluginname_example_section_display()`.
 
 ### Constant: `PLUGIN_ROOT_DIR`
 
