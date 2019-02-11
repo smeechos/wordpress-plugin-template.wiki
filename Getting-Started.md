@@ -76,6 +76,12 @@ This will bring in all the dependencies we need for our plugin development (Gulp
 
 Several things need to be renamed to be unique to your plugin. For each **Item To Change**, change all instances of it within the plugin files.
 
+### Plugin Header
+
+This section tells WordPress some basic information regarding your plugin. This can be found in the main plugin file, `/wordpress-plugin-template.php`. Each item in the below screenshot should be changed to what you feel works for your plugin. For more information about the plugin header, please refer to the [WordPress documentation](https://developer.wordpress.org/plugins/plugin-basics/header-requirements/).
+
+https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-header.png
+
 ### File: /wordpress-plugin-template.php
 
 This is the main plugin file, and this should match the plugin directory name that you chose when moving the files (in this example, the directory was `/my-plugin`, so the file name is `my-plugin.php`.
@@ -142,7 +148,7 @@ Sets the plugin root directory. This is used throughout the plugin to help inclu
 
 **Item to Change**
 
-`PLUGIN_ROOT_DIR`
+The constant name `PLUGIN_ROOT_DIR`.
 
 **New Value**
 
@@ -154,7 +160,7 @@ Sets the plugin base name. This is used to with a hook to add a link to the plug
 
 **Item to Change**
 
-`PLUGIN_BASE_NAME`
+The constant name `PLUGIN_BASE_NAME`.
 
 **New Value**
 
@@ -166,7 +172,7 @@ Sets the plugin root directory URL. This is used to help enqueue CSS and JS prop
 
 **Item to Change**
 
-`PLUGIN_URL`
+The constant name `PLUGIN_URL`.
 
 **New Value**
 
@@ -178,8 +184,25 @@ This is used in many places throughout the plugin. Feel free to change anything 
 
 **Item to Change**
 
-`PLUGIN_SLUG_NAME`
+The constant name `PLUGIN_SLUG_NAME`, and its value.
 
 **New Value**
 
-I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_SLUG_NAME`).
+I'd suggest prefixing this constant (e.g. `MY_PLUGIN_PLUGIN_SLUG_NAME`). Remember to also change the value, which should match the value you put in the `Text Domain` field in the plugin header (see the first item in step four).
+
+## Step Five
+
+After following each of the above steps, everything should be working properly. To confirm, we'll test Gulp to make sure its installed and working, and we'll activate the plugin to see our basic settings page.
+
+**Testing Gulp**
+
+To test that it works correctly, you must `cd` into the directory that has the Gulp file (`gulpfile.js`). From there, run the `gulp` command, and if installed correctly, you should see the following output:
+
+https://github.com/smeechos/wordpress-plugin-template/blob/master/images/gulp-test.png
+
+**Activating the Plugin**
+
+We just want to confirm we can activate the plugin, view our settings page, and save a value.
+
+https://github.com/smeechos/wordpress-plugin-template/blob/master/images/plugin-page.png
+
