@@ -142,6 +142,18 @@ The class `WP_Plugin_Template_Load_Assets`.
 
 `Your_Plugin_Name_Load_Assets`
 
+### Function Prefixes
+
+Most of the functions are prefix with `wpplugintemplate_`, `wpplugintemplate_example_section_display()` for example. While this is fine, it is recommended that you update all functions' prefixes to something more custom. 
+
+**Item To Change**
+
+The `wpplugintemplate_` prefix for all functions that have it.
+
+**New Value**
+
+You should use the sam value that you are using in the `Text Domain` field in the plugin header (see the first item in step four).
+
 ### Constant: `PLUGIN_ROOT_DIR`
 
 Sets the plugin root directory. This is used throughout the plugin to help include files properly.
